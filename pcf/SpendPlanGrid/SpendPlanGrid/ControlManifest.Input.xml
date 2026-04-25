@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="ARNGCheckbook" constructor="SpendPlanGrid" version="0.0.1" display-name-key="Spend Plan Grid" description-key="12-month spend plan grid with planned/actual/variance rows" control-type="virtual" >
+    <external-service-usage enabled="false" />
+    <property name="boundField" display-name-key="Bound field" description-key="Field this PCF is bound to (typically book_name)" of-type="SingleLine.Text" usage="bound" required="true" />
+    <property name="rfLookupField" display-name-key="Requirement Funding lookup field" description-key="Lookup field on Spend Plan to Requirement Funding" of-type="SingleLine.Text" usage="input" required="true" default-value="book_requirementfunding" />
+    <property name="prioritizationLookupField" display-name-key="Prioritization lookup field" description-key="Lookup field on Spend Plan to Prioritization" of-type="SingleLine.Text" usage="input" required="true" default-value="book_prioritization" />
+    <property name="ufrLookupField" display-name-key="UFR lookup field" description-key="Lookup field on Spend Plan to Unfunded Request" of-type="SingleLine.Text" usage="input" required="false" default-value="book_unfundedrequest" />
+    <property name="editorRoleName" display-name-key="Editor role name" description-key="If set, only users in this security role can edit. Leave blank to allow all users." of-type="SingleLine.Text" usage="input" required="false" default-value="" />
+    <resources>
+      <code path="index.ts" order="1"/>
+      <css path="css/SpendPlanGrid.css" order="1" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="9.68.0" />
+    </resources>
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+      <uses-feature name="Utility" required="true" />
+    </feature-usage>
+  </control>
+</manifest>

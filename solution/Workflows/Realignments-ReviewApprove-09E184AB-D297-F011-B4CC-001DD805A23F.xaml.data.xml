@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Workflow WorkflowId="{09e184ab-d297-f011-b4cc-001dd805a23f}" Name="Realignments - Review/Approve" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <XamlFileName>/Workflows/Realignments-ReviewApprove-09E184AB-D297-F011-B4CC-001DD805A23F.xaml</XamlFileName>
+  <Type>1</Type>
+  <Subprocess>0</Subprocess>
+  <Category>4</Category>
+  <Mode>0</Mode>
+  <Scope>4</Scope>
+  <OnDemand>0</OnDemand>
+  <TriggerOnCreate>1</TriggerOnCreate>
+  <TriggerOnDelete>0</TriggerOnDelete>
+  <AsyncAutodelete>0</AsyncAutodelete>
+  <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+  <StateCode>1</StateCode>
+  <StatusCode>2</StatusCode>
+  <processorder>100</processorder>
+  <RunAs>1</RunAs>
+  <UniqueName>book_realignmentsreview</UniqueName>
+  <IsTransacted>1</IsTransacted>
+  <IntroducedVersion>1.2.1.1</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <BusinessProcessType>0</BusinessProcessType>
+  <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+  <ProcessTriggerScope>1</ProcessTriggerScope>
+  <ModernFlowType>0</ModernFlowType>
+  <PrimaryEntity>book_Realignments</PrimaryEntity>
+  <LocalizedNames>
+    <LocalizedName languagecode="1033" description="Realignments - Review/Approve" />
+  </LocalizedNames>
+  <labels>
+    <steplabels id="{9e9e047e-ead3-44a3-a1ce-ccd7f15ce130}">
+      <label languagecode="1033" description="Realignment Submission" />
+    </steplabels>
+    <steplabels id="{0b1582fc-8d6e-4d91-915c-776f1261aa57}">
+      <label languagecode="1033" description="Amount" />
+    </steplabels>
+    <steplabels id="{699cedb1-921b-4574-9d02-2d33b8169976}">
+      <label languagecode="1033" description="Credited Prioritization" />
+    </steplabels>
+    <steplabels id="{45bfed18-5ee0-47f0-9a01-a3fd6fee8075}">
+      <label languagecode="1033" description="Debited Prioritization" />
+    </steplabels>
+    <steplabels id="{a7d718f1-4050-45eb-8b6d-2d0af5061ff6}">
+      <label languagecode="1033" description="Debited Requirement" />
+    </steplabels>
+    <steplabels id="{08c811ac-01cf-4281-82ce-c7e304ef7295}">
+      <label languagecode="1033" description="Credited Requirement" />
+    </steplabels>
+    <steplabels id="{ef919f3a-b471-413e-8d6b-011ba2a72b3e}">
+      <label languagecode="1033" description="Remarks" />
+    </steplabels>
+    <steplabels id="{c84ebf9d-d623-4de0-9709-2309e49d7133}">
+      <label languagecode="1033" description="Same SAG / Fund" />
+    </steplabels>
+    <steplabels id="{273e9c6d-3d66-4442-8eb1-cf8b76802851}">
+      <label languagecode="1033" description="State Approval" />
+    </steplabels>
+    <steplabels id="{b2e9ce8d-fc88-4533-ba19-f02775123955}">
+      <label languagecode="1033" description="State Approval" />
+    </steplabels>
+    <steplabels id="{2382fbb4-ac50-4f44-bf28-459f43f844e4}">
+      <label languagecode="1033" description="State Approval" />
+    </steplabels>
+    <steplabels id="{c7ff25b2-223a-40b8-a695-153174fae978}">
+      <label languagecode="1033" description="State Approved" />
+    </steplabels>
+    <steplabels id="{832a5ab4-024d-4520-84c9-8e36c819137e}">
+      <label languagecode="1033" description="NPM Concurrence" />
+    </steplabels>
+    <steplabels id="{89d5ac48-6863-4f20-9c08-e403d2212e1e}">
+      <label languagecode="1033" description="Payee Concurrence" />
+    </steplabels>
+    <steplabels id="{314b5839-c6d2-41de-bf90-bfdeb6ebeabf}">
+      <label languagecode="1033" description="Payer Concurrence" />
+    </steplabels>
+    <steplabels id="{c58e7fba-14d0-451a-89ed-9fbc84d9ca43}">
+      <label languagecode="1033" description="BE Approval" />
+    </steplabels>
+    <steplabels id="{766bae1d-f58b-4eed-bf3a-7fc37225d062}">
+      <label languagecode="1033" description="BE Decision" />
+    </steplabels>
+    <steplabels id="{51153ce7-0ef1-4769-9deb-c00c5f883c01}">
+      <label languagecode="1033" description="NPM Concurrence" />
+    </steplabels>
+    <steplabels id="{115d45ea-fe35-4e34-b165-984c63c10cee}">
+      <label languagecode="1033" description="Payee Concurrence" />
+    </steplabels>
+    <steplabels id="{8c1dc12f-c497-4b66-92ce-e7d2aff21a9a}">
+      <label languagecode="1033" description="Payer Concurrence" />
+    </steplabels>
+    <steplabels id="{3182c37f-5355-4a50-af81-a78299e9600b}">
+      <label languagecode="1033" description="BE Approval" />
+    </steplabels>
+    <steplabels id="{37d05666-47cf-412d-8dac-ac971c5ca8fa}">
+      <label languagecode="1033" description="Payee Concurrence" />
+    </steplabels>
+  </labels>
+</Workflow>

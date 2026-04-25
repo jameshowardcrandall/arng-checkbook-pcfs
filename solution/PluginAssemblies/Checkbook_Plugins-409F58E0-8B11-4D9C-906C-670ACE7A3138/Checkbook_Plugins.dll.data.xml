@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PluginAssembly FullName="Checkbook_Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=041fde141b612e28" PluginAssemblyId="409f58e0-8b11-4d9c-906c-670ace7a3138" CustomizationLevel="1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsolationMode>2</IsolationMode>
+  <SourceType>0</SourceType>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <FileName>/PluginAssemblies/Checkbook_Plugins-409F58E0-8B11-4D9C-906C-670ACE7A3138/Checkbook_Plugins.dll</FileName>
+  <PluginTypes>
+    <PluginType AssemblyQualifiedName="Checkbook.Plugins.PostOperations.DecisionRollupRecalculator, Checkbook_Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=041fde141b612e28" PluginTypeId="a7c8d7a9-91da-4a55-8bf9-e089947912a2" Name="Checkbook.Plugins.PostOperations.DecisionRollupRecalculator">
+      <FriendlyName>135bc842-b09d-4eef-ae0b-6148c740a3ed</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Checkbook.Plugins.PostOperations.FundingLineTDPRemainingUpdater, Checkbook_Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=041fde141b612e28" PluginTypeId="c879d903-9950-4b57-a16c-2591435a17d0" Name="Checkbook.Plugins.PostOperations.FundingLineTDPRemainingUpdater">
+      <FriendlyName>a17aa9a1-dcc7-4dbc-9a0a-26b4bd7b6e05</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Checkbook.Plugins.PostOperations.FundingTrackTDPRecalculator, Checkbook_Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=041fde141b612e28" PluginTypeId="a69dd853-69e5-46f1-b09a-42212bf6ef65" Name="Checkbook.Plugins.PostOperations.FundingTrackTDPRecalculator">
+      <FriendlyName>46030044-0324-4f2b-9cd6-01070e1fca4b</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Checkbook.Plugins.PostOperations.RequirementFundingTDPRemainingUpdater, Checkbook_Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=041fde141b612e28" PluginTypeId="2594de16-87b3-4a33-9d29-717acf9408ed" Name="Checkbook.Plugins.PostOperations.RequirementFundingTDPRemainingUpdater">
+      <FriendlyName>ad93b664-b751-42d9-93d2-38702ab669c5</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Checkbook.Plugins.Realignments.SetSameFundSagFlagPlugin, Checkbook_Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=041fde141b612e28" PluginTypeId="d5bf28d9-3a19-4ce4-9d29-11af4410fc61" Name="Checkbook.Plugins.Realignments.SetSameFundSagFlagPlugin">
+      <FriendlyName>221157ad-c648-4c05-9815-05c5bd5667fa</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Checkbook.Plugins.Validation.RequirementFundingTDPValidator, Checkbook_Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=041fde141b612e28" PluginTypeId="c3a6788b-b1f8-4fd5-9d4d-6c86fcbe8388" Name="Checkbook.Plugins.Validation.RequirementFundingTDPValidator">
+      <FriendlyName>4b1404fb-8489-4b55-8c9e-3181f3918e1e</FriendlyName>
+    </PluginType>
+  </PluginTypes>
+</PluginAssembly>

@@ -1,0 +1,137 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_commondataserviceforapps": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "book_sharedcommondataserviceforapps_9388f"
+        },
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        }
+      },
+      "triggers": {
+        "Recurrence": {
+          "recurrence": {
+            "frequency": "Day",
+            "interval": 1,
+            "startTime": "2026-03-21T03:00:00Z"
+          },
+          "evaluatedRecurrence": {
+            "frequency": "Day",
+            "interval": 1,
+            "startTime": "2026-03-21T03:00:00Z"
+          },
+          "metadata": {
+            "operationMetadataId": "f38c9515-8089-4f3e-9f71-ea124b1a18b3"
+          },
+          "type": "Recurrence"
+        }
+      },
+      "actions": {
+        "List_LOAs": {
+          "runAfter": {},
+          "metadata": {
+            "operationMetadataId": "8c245ee6-4e5a-4850-8abd-f557a3abed26"
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "ListRecords",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+            },
+            "parameters": {
+              "entityName": "book_fundinglines",
+              "$filter": "statecode eq 0"
+            },
+            "authentication": "@parameters('$authentication')"
+          },
+          "runtimeConfiguration": {
+            "paginationPolicy": {
+              "minimumItemCount": 10000
+            }
+          }
+        },
+        "Loop_through_LOAs": {
+          "foreach": "@outputs('List_LOAs')?['body/value']",
+          "actions": {
+            "Loop_through_Req_Fundings": {
+              "runAfter": {},
+              "metadata": {
+                "operationMetadataId": "c28155d7-b1c0-4537-b88f-9cef0d4a32c0"
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "ListRecords",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+                },
+                "parameters": {
+                  "entityName": "book_requirementfundings",
+                  "fetchXml": "<fetch aggregate=\"true\">\n    <entity name=\"book_requirementfunding\">\n        <attribute name=\"book_tdp\" alias=\"total_tdp\" aggregate=\"sum\"/>\n        <filter type=\"and\">\n            <condition attribute=\"book_lineofaccounting\" operator=\"eq\" value=\"@{items('Loop_through_LOAs')?['book_fundinglineid']}\"/>\n        </filter>\n    </entity>\n</fetch>"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "Update_LOA": {
+              "runAfter": {
+                "Loop_through_Req_Fundings": [
+                  "Succeeded"
+                ]
+              },
+              "metadata": {
+                "operationMetadataId": "245d7740-5172-46b5-9e06-21bcd2ed8c2f"
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "UpdateOnlyRecord",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+                },
+                "parameters": {
+                  "entityName": "book_fundinglines",
+                  "recordId": "@items('Loop_through_LOAs')?['book_fundinglineid']",
+                  "item/book_tdpremaining": "@sub(items('Loop_through_LOAs')?['book_tdp'], first(outputs('Loop_through_Req_Fundings')?['body/value'])?['total_tdp'])"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            }
+          },
+          "runAfter": {
+            "List_LOAs": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "cd6076c0-b951-47e5-9d77-f6deccc9310b"
+          },
+          "type": "Foreach",
+          "runtimeConfiguration": {
+            "concurrency": {
+              "repetitions": 20
+            }
+          }
+        }
+      }
+    },
+    "templateName": ""
+  },
+  "schemaVersion": "1.0.0.0"
+}

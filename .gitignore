@@ -1,0 +1,25 @@
+# PCF / Node
+node_modules/
+out/
+obj/
+bin/
+
+# PCF generated types
+**/generated/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local pac/auth
+.auth
+*.pac

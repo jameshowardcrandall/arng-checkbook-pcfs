@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{61be694b-5a0d-4cbe-96e6-1da713fe3690}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="book_name" select="1" icon="1" preview="1">
+        <row name="result" id="book_fundingtrackid">
+          <cell name="book_name" width="300" />
+          <cell name="book_boc" width="100" />
+          <cell name="book_dollartype" width="108" />
+          <cell name="book_ape" width="100" />
+          <cell name="book_sag" width="100" />
+          <cell name="book_pg" width="100" />
+          <cell name="book_newresourceamount" width="142" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="book_fundingtrack">
+          <attribute name="book_fundingtrackid" />
+          <attribute name="book_name" />
+          <order attribute="book_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+          <attribute name="book_newresourceamount" />
+          <attribute name="book_ape" />
+          <attribute name="book_boc" />
+          <attribute name="book_dollartype" />
+          <attribute name="book_sag" />
+          <attribute name="book_pg" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Inactive Funding Tracks" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{724a5cbf-3c5c-4bf6-80e0-c3aec0eb6239}</savedqueryid>
+    <layoutxml>
+      <grid name="book_realignmentses" jump="book_name" select="1" icon="1" preview="1">
+        <row name="book_realignments" id="book_realignmentsid">
+          <cell name="book_newdebitedrequirement" width="161" />
+          <cell name="book_newcreditedrequirement" width="165" />
+          <cell name="book_debitedprioritization" width="162" />
+          <cell name="book_creditedprioritization" width="166" />
+          <cell name="book_newamount" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>2</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="book_realignments">
+          <attribute name="book_realignmentsid" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="book_newdebitedrequirement" />
+          <attribute name="book_debitedprioritization" />
+          <attribute name="book_newcreditedrequirement" />
+          <attribute name="book_creditedprioritization" />
+          <attribute name="book_newamount" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.3</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Realignments Associated View" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

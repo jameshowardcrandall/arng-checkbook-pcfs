@@ -1,0 +1,27 @@
+.apg-root {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    padding: 8px;
+}
+.apg-tdp {
+    display: flex;
+    gap: 24px;
+    padding: 8px 12px;
+    background: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+.apg-tdp-over {
+    background: #fde7e9;
+    border-color: #d13438;
+    color: #a4262c;
+}
+.apg-table {
+    width: 100%;
+}
+.apg-totals {
+    background: #f5f5f5;
+}
+.apg-messagebar {
+    margin-bottom: 8px;
+}

@@ -1,0 +1,31 @@
+.aspg-root {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    padding: 8px;
+}
+.aspg-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+.aspg-table {
+    width: 100%;
+}
+.aspg-cell {
+    min-width: 90px;
+}
+.aspg-cell input {
+    text-align: right;
+}
+.aspg-rollup-tag {
+    font-size: 11px;
+    color: #707070;
+}
+.aspg-pos { color: #107c10; }
+.aspg-neg { color: #a4262c; }
+.aspg-children {
+    margin-top: 12px;
+}
+.aspg-messagebar {
+    margin-bottom: 8px;
+}

@@ -1,0 +1,267 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{b81f1e7a-d5c5-4a90-b302-c0117488d6da}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{9e9e047e-ead3-44a3-a1ce-ccd7f15ce130}" name="StageStep3" locklevel="0" expanded="true" visible="false" labelid="{7aee926c-d130-42fc-9c8a-23e87be0d647}">
+          <labels>
+            <label description="Realignment Submission" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{63a7572a-a701-999a-21a3-1f357e926bb6}" name="StageStep3_section1" labelid="{0692d52e-81ee-469a-aef6-60552c002e89}">
+                  <labels>
+                    <label description="Realignment Submission" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{0b1582fc-8d6e-4d91-915c-776f1261aa57}" showlabel="true" visible="true" labelid="{066d20c5-e7fa-48ae-8caa-4d952d4606a1}">
+                        <labels>
+                          <label description="Amount" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_newamount" classid="{0d2c745a-e5a8-4c8f-ba63-c6d3bb604660}" datafieldname="book_newamount" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{699cedb1-921b-4574-9d02-2d33b8169976}" showlabel="true" visible="true" labelid="{f38bbbe9-3f65-47e8-9c3d-86631be4813f}">
+                        <labels>
+                          <label description="Credited Prioritization" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_creditedprioritization" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="book_creditedprioritization" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{45bfed18-5ee0-47f0-9a01-a3fd6fee8075}" showlabel="true" visible="true" labelid="{74b031f9-9082-4c4f-a422-a301d96bd158}">
+                        <labels>
+                          <label description="Debited Prioritization" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_debitedprioritization" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="book_debitedprioritization" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a7d718f1-4050-45eb-8b6d-2d0af5061ff6}" showlabel="true" visible="true" labelid="{e81310a6-894a-4940-8ef8-ce4504f50780}">
+                        <labels>
+                          <label description="Debited Requirement" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_newdebitedrequirement" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="book_newdebitedrequirement" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{08c811ac-01cf-4281-82ce-c7e304ef7295}" showlabel="true" visible="true" labelid="{4b1fa222-4bf7-4af5-8103-e251cd327371}">
+                        <labels>
+                          <label description="Credited Requirement" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_newcreditedrequirement" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="book_newcreditedrequirement" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ef919f3a-b471-413e-8d6b-011ba2a72b3e}" showlabel="true" visible="true" labelid="{8ff75169-1c7a-4edd-870a-325c19bec1d2}">
+                        <labels>
+                          <label description="Remarks" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_remarks" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="book_remarks" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{c84ebf9d-d623-4de0-9709-2309e49d7133}" showlabel="true" visible="true" labelid="{5b10d64e-43f7-44c2-ae62-0cdfcc296e52}">
+                        <labels>
+                          <label description="Same SAG / Fund" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_samefundandsag" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="book_samefundandsag" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{273e9c6d-3d66-4442-8eb1-cf8b76802851}" name="StageStep19" locklevel="0" expanded="true" visible="false" labelid="{22bd4c2a-a222-4da9-8eee-ee1ec75536a1}">
+          <labels>
+            <label description="State Approval" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{a6c660d5-2b72-34f8-b500-6aa81756b019}" name="StageStep19_section1" labelid="{ae3774c7-4d41-4208-ae3f-e2f7d8dd05ac}">
+                  <labels>
+                    <label description="State Approval" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{b2e9ce8d-fc88-4533-ba19-f02775123955}" showlabel="true" visible="true" labelid="{90f06ffb-85d8-45a7-baa8-37c239950282}">
+                        <labels>
+                          <label description="State Approval" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_stateapproved" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="book_stateapproved" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{2382fbb4-ac50-4f44-bf28-459f43f844e4}" name="StageStep23" locklevel="0" expanded="true" visible="false" labelid="{75aac4f7-12d2-4a60-995c-edbea4c6cac2}">
+          <labels>
+            <label description="State Approval" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{ea299df4-0df4-27f2-f35c-05925be93e5a}" name="StageStep23_section1" labelid="{c86f29e6-9e85-40ec-bd49-b3689509d753}">
+                  <labels>
+                    <label description="State Approval" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{c7ff25b2-223a-40b8-a695-153174fae978}" showlabel="true" visible="true" labelid="{b1359622-deb2-4470-93a6-a8bd6652968b}">
+                        <labels>
+                          <label description="State Approved" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_stateapproved" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="book_stateapproved" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{832a5ab4-024d-4520-84c9-8e36c819137e}" name="StageStep27" locklevel="0" expanded="true" visible="false" labelid="{f3a8d5b8-8706-433b-b456-12316b64a1fc}">
+          <labels>
+            <label description="NPM Concurrence" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{fb81490f-c256-9fca-2799-3f841240d19c}" name="StageStep27_section1" labelid="{ac2db163-be87-4952-a75d-8581d062379a}">
+                  <labels>
+                    <label description="NPM Concurrence" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{89d5ac48-6863-4f20-9c08-e403d2212e1e}" showlabel="true" visible="true" labelid="{e4d582f6-ee76-4284-91e5-40d301e1a481}">
+                        <labels>
+                          <label description="Payee Concurrence" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_payeeconcurrence" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="book_payeeconcurrence" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{314b5839-c6d2-41de-bf90-bfdeb6ebeabf}" showlabel="true" visible="true" labelid="{934b7507-ae48-42f8-a257-2b53720262ed}">
+                        <labels>
+                          <label description="Payer Concurrence" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_payerconcurrence" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="book_payerconcurrence" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{c58e7fba-14d0-451a-89ed-9fbc84d9ca43}" name="StageStep33" locklevel="0" expanded="true" visible="false" labelid="{ce609c83-0f63-4d8c-928d-5dcbc1f79384}">
+          <labels>
+            <label description="BE Approval" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{d396b823-99d7-99c2-928a-4254a0f0a65a}" name="StageStep33_section1" labelid="{eb452c18-bda6-4cd2-b788-8eb23364d4fe}">
+                  <labels>
+                    <label description="BE Approval" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{766bae1d-f58b-4eed-bf3a-7fc37225d062}" showlabel="true" visible="true" labelid="{88ef8d2d-70c5-46c4-9e23-7514f3774129}">
+                        <labels>
+                          <label description="BE Decision" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_bedecision" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="book_bedecision" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{51153ce7-0ef1-4769-9deb-c00c5f883c01}" name="StageStep37" locklevel="0" expanded="true" visible="false" labelid="{4c048975-cbfd-4dc0-8eaa-3a8e9732fbba}">
+          <labels>
+            <label description="NPM Concurrence" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{032b6d14-32c3-7267-9552-dc0b5ed4e83d}" name="StageStep37_section1" labelid="{64d29a6e-f691-4604-b956-acf249259ec4}">
+                  <labels>
+                    <label description="NPM Concurrence" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{115d45ea-fe35-4e34-b165-984c63c10cee}" showlabel="true" visible="true" labelid="{88e0e6fc-993f-472f-a91e-d85659328e8b}">
+                        <labels>
+                          <label description="Payee Concurrence" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_payeeconcurrence" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="book_payeeconcurrence" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8c1dc12f-c497-4b66-92ce-e7d2aff21a9a}" showlabel="true" visible="true" labelid="{38be54f3-0cda-46bb-9148-478324a22d94}">
+                        <labels>
+                          <label description="Payer Concurrence" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_payerconcurrence" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="book_payerconcurrence" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{3182c37f-5355-4a50-af81-a78299e9600b}" name="StageStep43" locklevel="0" expanded="true" visible="false" labelid="{ff220921-340f-4245-a318-3ebca986e1e2}">
+          <labels>
+            <label description="BE Approval" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{73ef8d89-333e-f872-9ecd-9cd2f0f0d6be}" name="StageStep43_section1" labelid="{3f464314-2bd6-4aa7-95a5-51714c4d7f33}">
+                  <labels>
+                    <label description="BE Approval" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{37d05666-47cf-412d-8dac-ac971c5ca8fa}" showlabel="true" visible="true" labelid="{90502b4a-96ac-4f6a-a141-a637f554e6a3}">
+                        <labels>
+                          <label description="Payee Concurrence" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_book_realignments_book_realignmentsreview:book_bedecision" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="book_bedecision" disabled="false" relationship="bpf_book_realignments_book_realignmentsreview" isrequired="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>
